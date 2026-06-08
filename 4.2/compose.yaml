@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  web:
+    build:
+      context: ../3.2
+      dockerfile: Dockerfile.32
+    container_name: composetest
+    ports:
+      - "8080:80"
+    restart: unless-stopped
